@@ -1,0 +1,17 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.card {
+  border-radius: 15px;
+}
+
+.btn-primary {
+  padding: 10px 30px;
+  border-radius: 10px;
+}
+
+.alert {
+  font-size: 16px;
+  font-weight: 500;
+}
